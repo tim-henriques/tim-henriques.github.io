@@ -6,64 +6,51 @@
   <title>Tim Henriques – Maker Portfolio</title>
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { margin-bottom: 4px; }
-    nav { margin: 16px 0 40px; }
-    nav a { margin-right: 18px; color: #0b5cd5; text-decoration: none; font-weight: 600; }
-    section { margin-bottom: 70px; }
-    model-viewer { width: 100%; height: 500px; background: #f3f3f3; border-radius: 12px; }
-    .description { background: #fafafa; border-left: 4px solid #0b5cd5; padding: 12px 20px; border-radius: 6px; margin-top: 16px; }
-    .description h3 { margin: 12px 0 4px; font-size: 1rem; }
+    model-viewer { width: 100%; height: 500px; }
+    img { max-width: 100%; }
   </style>
 </head>
 <body>
   <h1>Maker Portfolio</h1>
   <p>Tim Henriques</p>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#plane">Plane</a>
+  <p>
+    <a href="#ecliptic">Ecliptic Enterprises</a> |
+    <a href="#about">About</a> |
+    <a href="#plane">Plane</a> |
     <a href="#jet-engine">Jet Engine</a>
-  </nav>
+  </p>
 
-  <!-- ABOUT ME -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>Hi! My name's Tim Henriques and I love building things. Over the past few years, I have learned how to code, 3D model, and configure physical electronics. With these skills I have enjoyed creating different projects and I have learned so much in the process.</p>
-  </section>
+  <h2 id="ecliptic">Ecliptic Enterprises Work</h2>
+  <p>Write about your role and what you worked on here.</p>
 
-  <!-- PROJECT 1: PLANE -->
-  <section id="plane">
-    <h2>Plane and Engine 3D Models</h2>
-    <model-viewer src="Plane.glb" camera-controls auto-rotate shadow-intensity="1"
-                  alt="3D model of a plane"></model-viewer>
+  <img src="ecliptic-1.jpg" alt="Ecliptic photo 1">
+  <img src="ecliptic-2.jpg" alt="Ecliptic photo 2">
+  <img src="ecliptic-3.jpg" alt="Ecliptic photo 3">
 
-    <div class="description">
-      </section>
+  <!-- To add a 3D model here, upload the .glb and remove the arrows around this line: -->
+  <!-- <model-viewer src="ecliptic-model.glb" camera-controls auto-rotate alt="Ecliptic 3D model"></model-viewer> -->
 
-  <!-- PROJECT 2: JET ENGINE -->
-  <section id="jet-engine">
-    <h2>Jet Engine</h2>
-    <model-viewer src="4 engines assembly.glb" camera-controls auto-rotate shadow-intensity="1"
-                  alt="3D model of all stages of a jet engine"></model-viewer>
+  <p>More text about what you learned.</p>
 
-    <div class="description">
-      <h3>Overview</h3>
-      <p>This past summer (2026), I was very interested in looking beyond my jet engine simulator so I decided to 3D model a real engine with all of its stages. After creating the engine I wanted to create a plane to go along with it and I later simulated airflow on the plane and engine in SimScale. (See below)</p>
+  <h2 id="about">About Me</h2>
+  <p>Hi! My name's Tim Henriques and I love building things. Over the past few years, I have learned how to code, 3D model, and configure physical electronics. With these skills I have enjoyed creating different projects and I have learned so much in the process.</p>
 
-      <h3>Design Process</h3>
-      <p>How did you design it? What features or challenges were there?</p>
+  <h2 id="plane">Plane and Engine 3D Models</h2>
+  <model-viewer src="Plane.glb" camera-controls auto-rotate alt="3D model of a plane"></model-viewer>
 
-      <h3>What I Learned</h3>
-      <p>What skills did you build or what would you do differently?</p>
-    </div>
+  <h2 id="jet-engine">Jet Engine</h2>
+  <model-viewer src="4 engines assembly.glb" camera-controls auto-rotate alt="3D model of all stages of a jet engine"></model-viewer>
 
-    <p>Designed in Onshape. <a href="https://cad.onshape.com/documents/92061b1ed828a8872ddf0bc2/w/394fbdb8c866ae09fad573fb/e/a803ff8a29b94785f6516aaf?renderMode=0&uiState=6b122c9a2e1a71c014567114">View the full CAD →</a></p>
-      
-    </div>
+  <h3>Overview</h3>
+  <p>This past summer (2026), I was very interested in looking beyond my jet engine simulator so I decided to 3D model a real engine with all of its stages. After creating the engine I wanted to create a plane to go along with it and I later simulated airflow on the plane and engine in SimScale. (See below)</p>
 
-   
-  
-  </section>
+  <h3>Design Process</h3>
+  <p>How did you design it? What features or challenges were there?</p>
+
+  <h3>What I Learned</h3>
+  <p>What skills did you build or what would you do differently?</p>
+
+  <p>Designed in Onshape. <a href="https://cad.onshape.com/documents/92061b1ed828a8872ddf0bc2/w/394fbdb8c866ae09fad573fb/e/a803ff8a29b94785f6516aaf?renderMode=0&uiState=6b122c9a2e1a71c014567114">View the full CAD →</a></p>
 </body>
 </html>
