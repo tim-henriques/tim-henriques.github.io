@@ -8,8 +8,15 @@
   <style>
 model-viewer { width: 100%; height: 500px; }
 img { max-width: 100%; }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.grid img, .grid video { width: 100%; height: 250px; object-fit: cover; }
+.grid { columns: 3 220px; column-gap: 8px; }
+.grid img, .grid video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+  break-inside: avoid;
+  border-radius: 6px;
+}
 </style>
 </head>
 <body>
