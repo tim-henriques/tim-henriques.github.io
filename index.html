@@ -75,7 +75,7 @@ img { max-width: 100%; }
   <p>Designed in Onshape. <a href="https://cad.onshape.com/documents/92061b1ed828a8872ddf0bc2/w/394fbdb8c866ae09fad573fb/e/a803ff8a29b94785f6516aaf?renderMode=0&uiState=6b122c9a2e1a71c014567114">View the full CAD →</a></p>
 
   <h2 id="SimScale">SimScale Simulations</h2>
-  <p>I decided to use my 3D model of an engine to figure out how different angles of attack on the front blades affects thrust. The pictures below are of a non-spinning engine and their solution fields. (left = 50 degrees, right = 70 degrees)</p>
+  <p>I decided to use my 3D model of an engine to figure out how different angles of attack on the front blades affects thrust. The pictures below are of two spinning engines and their solution fields at 5000 RPM and 100m/s airflow. (left = 50 degrees, right = 70 degrees)</p>
 
   <div class="grid">
     <img src="50deg engine.PNG" alt="50 degree angle of attack">
@@ -85,7 +85,7 @@ img { max-width: 100%; }
 
 
   <h3>Results</h3>
-  <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the plots, the 70 degree fan had a torque of 128.9 N·m about the engine axis, while 50 degree fan had 52.4 N·m. Its axial force was also higher, at 112.8 N compared with 51.4 N. Since the fan blades were not spinning, they do not directly show thrust. However, the higher torque and faster airflow inside the engine still indicate that the 70 degree fan would produce more thrust if it were spinning, while at the same time requiring more power to turn. </p>
+  <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the plots,the 50 degree fan produced 51.4 N of thrust and the 70 degree fan produced 112.8 N, about 2.2 times more. However, because of the difference in torque (52.4 N·m for the 50 degree fan versus 128.9 N·m for the 70 degree fan), the 70 degree fan is actually less efficient, because it requires more power per newton of thrust (Using P = τω). </p>
 
 
 
