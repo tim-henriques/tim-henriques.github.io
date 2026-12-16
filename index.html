@@ -75,22 +75,19 @@ img { max-width: 100%; }
   <p>Designed in Onshape. <a href="https://cad.onshape.com/documents/92061b1ed828a8872ddf0bc2/w/394fbdb8c866ae09fad573fb/e/a803ff8a29b94785f6516aaf?renderMode=0&uiState=6b122c9a2e1a71c014567114">View the full CAD →</a></p>
 
   <h2 id="SimScale">SimScale Simulations</h2>
-  <p>Write an intro here: what you simulated, and why.</p>
+  <p>I decided to use my 3D model of an engine to figure out how different angles of attack on the front blades affects thrust. The pictures below are of a non-spinning engine and their solution fields.</p>
 
   <div class="grid">
-    <img src="SimScale-1.jpg" alt="SimScale simulation 1">
-    <img src="SimScale-2.jpg" alt="SimScale simulation 2">
-    <img src="SimScale-3.jpg" alt="SimScale simulation 3">
+    <img src="50deg engine.PNG" alt="50 degree angle of attack">
+    <img src="70deg engine.PNG" alt="70 degree angle of attack">
+    
   </div>
 
-  <h3>Setup</h3>
-  <p>How did you set up the simulation? For example, the airspeed, the conditions, and which parts you tested.</p>
 
   <h3>Results</h3>
-  <p>What did the airflow show? Point out anything interesting in the images.</p>
+  <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the plots, the 70 degree fan had a torque of 128.9 N·m about the engine axis, while 50 degree fan had 52.4 N·m. Its axial force was also higher, at 112.8 N compared with 51.4 N. Since the fan blades were not spinning, they do not directly show thrust. However, the higher torque and faster airflow inside the engine still indicate that the 70 degree fan would produce more thrust if it were spinning, while at the same time requiring more power to turn. </p>
 
-  <h3>What I Learned</h3>
-  <p>What did you take away from it, and what would you change next time?</p>
+
 
   <h2 id="jet-simulator">Jet Engine Simulator</h2>
   <p>Before 3D modeling an engine, I built an interactive turbojet simulator during the fall of 2025, based on the J57-P-1 engine and using test data from NASA/NACA reports (NACA RM SE54D30). You can adjust engine RPM, fuel-air ratio, air flow, and afterburner fuel flow, or pick a preset (Idle, Takeoff, Military, or Combat). The simulator then calculates thrust, efficiency, exhaust temperature, turbine temperature, and fuel consumption, and shows the airflow through a cross-section of the engine. Recently, I picked the project back up and started researching how to model CFD of an engine's exhaust, but it is still a work in progress.</p>
