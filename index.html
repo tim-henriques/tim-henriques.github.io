@@ -62,10 +62,20 @@ img { max-width: 100%; }
 
 
 
-  <h2 id="plane">Plane and Engine 3D Models</h2>
+   <h2 id="jet-simulator">Jet Engine Simulator</h2>
+  <p>Before 3D modeling an engine, I built an interactive turbojet simulator during the fall of 2025, based on the J57-P-1 engine and using test data from NASA/NACA reports (NACA RM SE54D30). You can adjust engine RPM, fuel-air ratio, air flow, and afterburner fuel flow, or pick a preset (Idle, Takeoff, Military, or Combat). The simulator then calculates thrust, efficiency, exhaust temperature, turbine temperature, and fuel consumption, and shows the airflow through a cross-section of the engine. Recently, I picked the project back up and started researching how to model CFD of an engine's exhaust, but it is still a work in progress.</p>
+
+  <p>This project was mainly meant to help me learn how different variables are calculated in a jet engine. I relied on AI to code the frontend and backend and to build a baseline for the engine calculations. However, I implemented and verified calculations that more closely match NASA's J57 engine testing myself. One big difference between my model and the real engine NASA tested is the afterburner. I wanted to see how an afterburner would affect thrust and efficiency, and I learned that at high (and very unrealistic) fuel-to-air ratios, an afterburner can actually reduce thrust.</p>
+  <p>Try it below, or <a href="https://jet-simulator-seven.vercel.app/" target="_blank">open it full screen →</a></p>
+
+  <iframe src="https://jet-simulator-seven.vercel.app/" style="width:100%; height:800px; border:1px solid#ccc;"></iframe>
+
+  <p><a href="https://github.com/tim-henriques/JetSimulator">View the code on GitHub →</a></p>
+
+  <h2 id="plane">Plane 3D Model</h2>
   <model-viewer src="Plane.glb" camera-controls auto-rotate alt="3D model of a plane"></model-viewer>
 
-  <h2 id="jet-engine">Jet Engine</h2>
+  <h2 id="jet-engine">Jet Engine 3D Model</h2>
   <model-viewer src="4 engines assembly.glb" camera-controls auto-rotate alt="3D model of all stages of a jet engine"></model-viewer>
 
   <h3>Overview</h3>
@@ -80,23 +90,10 @@ img { max-width: 100%; }
   <div class="grid">
     <img src="50deg engine.PNG" alt="50 degree angle of attack">
     <img src="70deg engine.PNG" alt="70 degree angle of attack">
-    
   </div>
-
 
   <h3>Results</h3>
   <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the plots,the 50 degree fan produced 51.4 N of thrust and the 70 degree fan produced 112.8 N, about 2.2 times more. However, because of the difference in torque (52.4 N·m for the 50 degree fan versus 128.9 N·m for the 70 degree fan), the 70 degree fan is actually less efficient, because it requires more power per newton of thrust (Using P = τω). </p>
 
-
-
-  <h2 id="jet-simulator">Jet Engine Simulator</h2>
-  <p>Before 3D modeling an engine, I built an interactive turbojet simulator during the fall of 2025, based on the J57-P-1 engine and using test data from NASA/NACA reports (NACA RM SE54D30). You can adjust engine RPM, fuel-air ratio, air flow, and afterburner fuel flow, or pick a preset (Idle, Takeoff, Military, or Combat). The simulator then calculates thrust, efficiency, exhaust temperature, turbine temperature, and fuel consumption, and shows the airflow through a cross-section of the engine. Recently, I picked the project back up and started researching how to model CFD of an engine's exhaust, but it is still a work in progress.</p>
-
-<p>This project was mainly meant to help me learn how different variables are calculated in a jet engine. I relied on AI to code the frontend and backend and to build a baseline for the engine calculations. However, I implemented and verified calculations that more closely match NASA's J57 engine testing myself. One big difference between my model and the real engine NASA tested is the afterburner. I wanted to see how an afterburner would affect thrust and efficiency, and I learned that at high (and very unrealistic) fuel-to-air ratios, an afterburner can actually reduce thrust.</p>
-  <p>Try it below, or <a href="https://jet-simulator-seven.vercel.app/" target="_blank">open it full screen →</a></p>
-
-  <iframe src="https://jet-simulator-seven.vercel.app/" style="width:100%; height:800px; border:1px solid #ccc;"></iframe>
-
-  <p><a href="https://github.com/tim-henriques/JetSimulator">View the code on GitHub →</a></p>
 </body>
 </html>
