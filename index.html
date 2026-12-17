@@ -74,31 +74,31 @@ img { max-width: 100%; }
 
   <h3>Overview</h3>
   <p>This past summer (2026), I was very interested in looking beyond my jet engine simulator, so I decided to 3D model a real engine with all of its stages.</p>
-  <p>I learned to 3D model in Onshape. At first, I was super confused, but by practicing with a table, then a camera stand, and then abstract shapes, I learned the skills I needed to model an engine of my own. I think my biggest challenge was finding a model to base it off of. I couldn't find an easily accessible 3D model of a jet engine, so I used a Google image of an engine cross-section and based my model off of that. As a result, my model has the general angles and shapes of each fan blade and each section of the engine. After creating the engine, I made a plane to go along with it. I later simulated airflow through the engine in SimScale to test different angles of attack on the fan blades (see "SimScale Simulations" below). In the future, I would love to make another version with more precise measurements, based on the F119-PW-100 engine with thrust-vectoring flaps.</p>
+  <p>I learned to 3D model in Onshape. At first, I was super confused, but by practicing with a table, then a camera stand, and then abstract shapes, I learned the skills I needed to model an engine of my own. I think my biggest challenge was finding a model to base it off of. I couldn't find an easily accessible 3D model of a jet engine, so I used a Google image of an engine cross-section and based my model off of that. As a result, my model has the general angles and shapes of each fan blade and each section of the engine. After creating the engine, I made a plane to go along with it. I later simulated airflow through the engine in SimScale to test different blade pitches on the fan blades (see "SimScale Simulations" below). In the future, I would love to make another version with more precise measurements, based on the F119-PW-100 engine with thrust-vectoring flaps.</p>
 
   <p>Designed in Onshape. <a href="https://cad.onshape.com/documents/92061b1ed828a8872ddf0bc2/w/394fbdb8c866ae09fad573fb/e/a803ff8a29b94785f6516aaf?renderMode=0&uiState=6b122c9a2e1a71c014567114">View the full CAD →</a></p>
 <model-viewer src="Plane.glb" camera-controls auto-rotate alt="3D model of a plane"></model-viewer>
   <h2 id="SimScale">SimScale Simulations</h2>
-  <p>I decided to use my 3D model of an engine to figure out how different angles of attack on the front blades affects thrust. The pictures below are of two spinning engines and their solution fields at 5000 RPM and 100m/s airflow. (left = 50 degrees, right = 70 degrees)</p>
+  <p>I decided to use my 3D model of an engine to figure out how different blade pitches on the front blades affects thrust. The pictures below are of two spinning engines and their solution fields at 5000 RPM and 100m/s airflow. (left = 50 degrees, right = 70 degrees)</p>
 
   <div class="grid">
-    <img src="50deg engine.PNG" alt="50 degree angle of attack">
-    <img src="70deg engine.PNG" alt="70 degree angle of attack">
+    <img src="50deg engine.PNG" alt="50 degree blade pitch">
+    <img src="70deg engine.PNG" alt="70 degree blade pitch">
   </div>
 
   <h3>Results</h3>
-  <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the force plots, the 50 degree fan produced 51.4 N of thrust and the 70 degree fan produced 112.8 N. However, because of the difference in torque (52.4 N·m for the 50 degree fan versus 128.9 N·m for the 70 degree fan), the 70 degree fan is actually less efficient, because it requires more power per newton of thrust (Using P = τω). </p>
+  <p>The 50 degree engine slows the airflow drastically more than the 70 degree engine. Looking at the force plots, the 50 degree fan produced 51.4 N of thrust and the 70 degree fan produced 112.8 N. However, because of the difference in torque (52.4 N·m for the 50 degree fan versus 128.9 N·m for the 70 degree fan), the 70 degree fan is actually less efficient, because it requires more power per newton of thrust (Using P = τω) So 1.02 N·m per newton of thrust for the 50° fan and 1.14 for the 70° fan. Thus, the 70° fan needs about 12% more power for each newton. </p>
   <h2 id="club-rush">Club Rush Signup Website</h2>
   
 
   <iframe src="ClubRushWebsite.jpg" style="width:100%; height:800px; border:1px solid #ccc;"></iframe>
-<p>For St Francis High School's annual Club Rush, I decided to make my own website to organize signups because using paper signups was very hectic and students could only signup one day of the year. My website initially started out as a signup for all of our NEHS-run clubs, but after working successfully, I proposed it to be used by the entire school. </p>
+<p>For St. Francis High School's annual Club Rush, I decided to make my own website to organize signups because using paper signups was very hectic and students could only sign up one day of the year. My website initially started out as a signup for all of our NEHS-run clubs, but after working successfully, I proposed it to be used by the entire school. I used Cursor to help create the code for the website.</p>
 
 <p>When using my website, all students need to do is enter their name and email and click on every club that they want to join. On the backend, it is a bit more complex. Whenever someone clicks a join button for a club, that request is sent to a database (hosted by Upstash) and pasted into a Google Sheet by Google Sheets API at a slower pace. Then club leaders are able to see who signed up for their specific club through tabs on a Google Sheet.</p>
   
-<p>During my junior year, it worked but many students were recieving errors that their signups were not going through because of an API overload. In the end, the google sheet recieved all of the signups but my website added to the chaos. In order to solve this during my senior year, I had the information first go into a database hosted by Upstash so that the API could paste at its own pace without being overloaded. During both my junior and senior years, the website reached around 600 concurrent users and garnered 2000 signups during Club Rush day.</p>
+<p>During my junior year, it worked but many students were receiving errors that their signups were not going through because of an API overload. In the end, the Google Sheet received all of the signups but my website added to the chaos. In order to solve this during my senior year, I had the information first go into a database hosted by Upstash so that the API could paste at its own pace without being overloaded. During both my junior and senior years, the website reached around 600 concurrent users and garnered 2000 signups during Club Rush day.</p>
 
-  <p><a href="sfhsclubs.vercel.app" target="_blank">Visit the website →</a></p>
+  <p><a href="https://sfhsclubs.vercel.app" target="_blank">Visit the website →</a></p>
 
 <p><a href="https://github.com/tim-henriques/SFHSClubRush" target="_blank">View the code on GitHub →</a></p>
 </body>
