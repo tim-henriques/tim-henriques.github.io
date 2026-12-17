@@ -65,7 +65,7 @@ img { max-width: 100%; }
    <h2 id="jet-simulator">Jet Engine Simulator</h2>
   <p>I built an interactive turbojet simulator during the fall of 2025, based on the J57-P-1 engine and test data from NASA/NACA reports (NACA RM SE54D30). You can adjust engine RPM, fuel-air ratio, air flow, and afterburner fuel flow, or pick a preset (Idle, Takeoff, Military, or Combat). The simulator then calculates thrust, efficiency, exhaust temperature, turbine temperature, and fuel consumption, and shows the airflow through a cross-section of the engine. Recently, I picked the project back up and started researching how to model CFD of an engine's exhaust, but it is still a work in progress.</p>
 
-  <p>This project was mainly meant to help me learn how different variables are calculated in a jet engine. I relied on Cursor AI to code the frontend and backend and to build a baseline for the engine calculations. However, I implemented and verified calculations that more closely match NASA's J57 engine testing myself. One big difference between my model and the real engine NASA tested is the afterburner. I wanted to see how an afterburner would affect thrust and efficiency, and I learned that at high (and very unrealistic) fuel-to-air ratios, an afterburner can actually reduce thrust.</p>
+  <p>This project was mainly meant to help me learn how different variables are calculated in a jet engine. I relied on Cursor AI to code the frontend and backend and to build a baseline for the engine calculations. However, while it made rough calculations, I personally adjusted the calculations myself. At first I tested how different constants would affect the outputs but later looked at NASA J-57 testing data (NACA RM SE54D30) and created a realistic physics calculation of the engine. One big difference between my model and the real engine NASA tested is the afterburner. I wanted to see how an afterburner would affect thrust and efficiency, and I learned that at high (and very unrealistic) fuel-to-air ratios, an afterburner can actually reduce thrust.</p>
   <p>Try it below, or <a href="https://jet-simulator-seven.vercel.app/" target="_blank">open it full screen →</a></p>
 
   <iframe src="https://jet-simulator-seven.vercel.app/" style="width:100%; height:800px; border:1px solid#ccc;"></iframe>
@@ -93,6 +93,18 @@ img { max-width: 100%; }
 
   <h3>Results</h3>
   <p>The 50 degree engine shows a slow airflow following its entrance into the engine while the 70 degree engine is much faster. Looking at the force plots, the 50 degree fan produced 51.4 N of thrust and the 70 degree fan produced 112.8 N. However, because of the difference in torque (52.4 N·m for the 50 degree fan versus 128.9 N·m for the 70 degree fan), the 70 degree fan is actually less efficient, because it requires more power per newton of thrust (Using P = τω). </p>
+  <h2 id="club-rush">Club Rush Signup Website</h2>
+  
 
+  <iframe src="ClubRushWebsite.pdf" style="width:100%; height:800px; border:1px solid #ccc;"></iframe>
+<p>For St Francis High School's annual Club Rush, I decided to make my own website to organize signups because using paper signups was very hectic and students could only signup one day of the year. My website initially started out as a signup for all of our NEHS-run clubs, but after working successfully, I proposed it to be used by the entire school. </p>
+
+<p>When using my website, all students need to do is enter their name and email and click on every club that they want to join. On the backend, it is a bit more complex. Whenever someone clicks a join button for a club, that request is sent to a database (hosted by Upstash) and pasted into a Google Sheet by Google Sheets API at a slower pace. Then club leaders are able to see who signed up for their specific club through tabs on a Google Sheet.</p>
+  
+<p>During my junior year, it worked but many students were recieving errors that their signups were not going through because of an API overload. In the end, the google sheet recieved all of the signups but my website added to the chaos. In order to solve this during my senior year, I had the information first go into a database hosted by Upstash so that the API could paste at its own pace without being overloaded. During both my junior and senior years, the website reached around 600 concurrent users and garnered 2000 signups during Club Rush day.</p>
+
+  <p><a href="sfhsclubs.vercel.app" target="_blank">Visit the website →</a></p>
+
+<p><a href="https://github.com/tim-henriques/SFHSClubRush" target="_blank">View the code on GitHub →</a></p>
 </body>
 </html>
