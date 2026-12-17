@@ -91,12 +91,12 @@ img { max-width: 100%; }
   <h2 id="club-rush">Club Rush Signup Website</h2>
   
 
-  <iframe src="ClubRushWebsite.jpg" style="width:100%; height:800px; border:1px solid #ccc;"></iframe>
+  <img src="ClubRushWebsite.jpg" alt="Club Rush signup website" style="width:100%; height:auto; border:1px solid #ccc; border-radius:6px;">
 <p>For St. Francis High School's annual Club Rush, I decided to make my own website to organize signups because using paper signups was very hectic and students could only sign up one day of the year. My website initially started out as a signup for all of our NEHS-run clubs, but after working successfully, I proposed it to be used by the entire school. I used Cursor to help create the code for the website.</p>
 
 <p>When using my website, all students need to do is enter their name and email and click on every club that they want to join. On the backend, it is a bit more complex. Whenever someone clicks a join button for a club, that request is sent to a database (hosted by Upstash) and pasted into a Google Sheet by Google Sheets API at a slower pace. Then club leaders are able to see who signed up for their specific club through tabs on a Google Sheet.</p>
   
-<p>During my junior year, it worked but many students were receiving errors that their signups were not going through because of an API overload. In the end, the Google Sheet received all of the signups but my website added to the chaos. In order to solve this during my senior year, I had the information first go into a database hosted by Upstash so that the API could paste at its own pace without being overloaded. During both my junior and senior years, the website reached around 600 concurrent users and garnered 2000 signups during Club Rush day.</p>
+<p>During my junior year, it worked but many students were receiving errors that their signups were not going through because of an API overload. In the end, the Google Sheet received all of the signups but my website added to the chaos. In order to solve this during my senior year, I had the information first go into a database hosted by Upstash so that the API could paste at its own pace without being overloaded. During both my junior and senior years, the website reached around 600 concurrent users and garnered 2000 signups each during Club Rush day.</p>
 
   <p><a href="https://sfhsclubs.vercel.app" target="_blank">Visit the website →</a></p>
 
